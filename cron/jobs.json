@@ -207,15 +207,15 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 3115
+        "completed": 3116
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-26T17:57:04.746611+08:00",
-      "next_run_at": "2026-12-07T15:41:32.036983+08:00",
-      "last_run_at": "2026-12-07T13:41:02.443652+08:00",
+      "next_run_at": "2026-12-07T16:43:33.364905+08:00",
+      "last_run_at": "2026-12-07T14:43:16.564668+08:00",
       "last_status": "ok",
       "last_error": null,
       "last_delivery_error": null,
@@ -232,5 +232,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-07T14:41:32.036983+08:00"
+  "updated_at": "2026-12-07T15:43:33.365877+08:00"
 }
