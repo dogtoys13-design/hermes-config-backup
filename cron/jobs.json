@@ -207,17 +207,17 @@
       "schedule_display": "every 60m",
       "repeat": {
         "times": null,
-        "completed": 3234
+        "completed": 3235
       },
       "enabled": true,
       "state": "scheduled",
       "paused_at": null,
       "paused_reason": null,
       "created_at": "2026-07-26T17:57:04.746611+08:00",
-      "next_run_at": "2026-12-12T19:37:55.718898+08:00",
-      "last_run_at": "2026-12-12T17:37:53.530319+08:00",
-      "last_status": "error",
-      "last_error": "Script timed out after 3600s: C:\\Users\\Administrator\\AppData\\Local\\hermes\\scripts\\github_backup.py",
+      "next_run_at": "2026-12-12T20:39:56.851222+08:00",
+      "last_run_at": "2026-12-12T18:39:53.461729+08:00",
+      "last_status": "ok",
+      "last_error": null,
       "last_delivery_error": null,
       "deliver": "local",
       "origin": {
@@ -232,5 +232,5 @@
       "fire_claim": null
     }
   ],
-  "updated_at": "2026-12-12T18:37:55.718898+08:00"
+  "updated_at": "2026-12-12T19:39:56.852194+08:00"
 }
